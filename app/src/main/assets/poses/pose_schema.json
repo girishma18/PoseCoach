@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PoseTemplate",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "difficulty",
+    "previewImage",
+    "targetLandmarks",
+    "keyJoints",
+    "hintRules",
+    "tags"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "category": { "type": "string" },
+    "difficulty": { "type": "string" },
+    "previewImage": { "type": "string" },
+    "targetLandmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["x", "y"],
+        "properties": {
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "z": { "type": "number" },
+          "visibility": { "type": "number" }
+        }
+      }
+    },
+    "keyJoints": { "type": "array", "items": { "type": "string" } },
+    "hintRules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["joint", "operator", "threshold", "message"],
+        "properties": {
+          "joint": { "type": "string" },
+          "operator": { "type": "string" },
+          "threshold": { "type": "number" },
+          "message": { "type": "string" }
+        }
+      }
+    },
+    "tags": { "type": "array", "items": { "type": "string" } }
+  }
+}
