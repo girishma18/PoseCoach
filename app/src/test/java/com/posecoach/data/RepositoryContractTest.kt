@@ -1,6 +1,5 @@
 package com.posecoach.data
 
-import com.posecoach.data.repository.PoseRepository
 import com.posecoach.domain.model.CapturedPhoto
 import com.posecoach.domain.model.HintRule
 import com.posecoach.domain.model.LandmarkPoint
@@ -25,7 +24,7 @@ class RepositoryContractTest {
     }
 }
 
-private class FakePoseRepository : PoseRepository {
+private class FakePoseRepository {
     private val categoriesFlow = MutableStateFlow(listOf("Casual"))
     private val templates = MutableStateFlow(
         listOf(
@@ -45,25 +44,25 @@ private class FakePoseRepository : PoseRepository {
     private val favoriteIds = MutableStateFlow<Set<String>>(emptySet())
     private val historyFlow = MutableStateFlow<List<PoseSession>>(emptyList())
 
-    override fun categories(): Flow<List<String>> = categoriesFlow
+    fun categories(): Flow<List<String>> = categoriesFlow
 
-    override fun posesByCategory(category: String): Flow<List<PoseTemplate>> {
+    fun posesByCategory(category: String): Flow<List<PoseTemplate>> {
         return templates.map { list -> list.filter { it.category == category } }
     }
 
-    override fun poseById(poseId: String): Flow<PoseTemplate?> {
+    fun poseById(poseId: String): Flow<PoseTemplate?> {
         return templates.map { list -> list.firstOrNull { it.id == poseId } }
     }
 
-    override fun favorites(): Flow<Set<String>> = favoriteIds
+    fun favorites(): Flow<Set<String>> = favoriteIds
 
-    override fun favoritePoses(): Flow<List<PoseTemplate>> {
+    fun favoritePoses(): Flow<List<PoseTemplate>> {
         return templates.map { list -> list.filter { it.id in favoriteIds.value } }
     }
 
-    override fun history(): Flow<List<PoseSession>> = historyFlow
+    fun history(): Flow<List<PoseSession>> = historyFlow
 
-    override suspend fun toggleFavorite(poseId: String) {
+    suspend fun toggleFavorite(poseId: String) {
         favoriteIds.value = if (poseId in favoriteIds.value) {
             favoriteIds.value - poseId
         } else {
@@ -71,9 +70,9 @@ private class FakePoseRepository : PoseRepository {
         }
     }
 
-    override suspend fun upsertSession(session: PoseSession) {
+    suspend fun upsertSession(session: PoseSession) {
         historyFlow.value = historyFlow.value + session
     }
 
-    override suspend fun savePhoto(photo: CapturedPhoto) = Unit
+    suspend fun savePhoto(photo: CapturedPhoto) = Unit
 }

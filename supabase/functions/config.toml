@@ -1,0 +1,7 @@
+[functions.ingest-poses]
+# Daily at 2 AM UTC — ingest 5 new poses from Pexels
+schedule = "0 2 * * *"
+
+[functions.recalculate-trending]
+# Daily at 3 AM UTC — recalculate trending scores after ingest
+schedule = "0 3 * * *"

@@ -1,0 +1,17 @@
+<resources>
+    <string name="suggestion_detecting_context">Detecting context from camera...</string>
+    <string name="suggestion_detecting_short">Detecting...</string>
+    <string name="suggestion_detected_context">Detected context</string>
+    <string name="suggestion_use_detected">Use detected</string>
+    <string name="suggestion_confidence_low">Detected, Low confidence</string>
+    <string name="suggestion_confidence_percent">Detected %1$d%%</string>
+    <string name="suggestion_chip_label">%1$s: %2$s (%3$s)</string>
+    <string name="suggestion_edit_field">Edit %1$s</string>
+    <string name="suggestion_people_label">People</string>
+    <string name="suggestion_location_label">Location</string>
+    <string name="camera_guidance_raise_camera">Raise camera</string>
+    <string name="camera_guidance_lower_camera">Lower camera</string>
+    <string name="camera_guidance_close">X</string>
+    <string name="camera_guidance_expand_tab">Show guidance</string>
+    <string name="camera_guidance_default_step">Step 1: Align to the framing guide</string>
+</resources>

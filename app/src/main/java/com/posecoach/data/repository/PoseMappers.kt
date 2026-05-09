@@ -1,18 +1,36 @@
 package com.posecoach.data.repository
 
+import com.posecoach.data.local.CachedPoseEntity
 import com.posecoach.data.local.CapturedPhotoEntity
 import com.posecoach.data.local.PoseSessionEntity
 import com.posecoach.data.local.PoseTemplateEntity
 import com.posecoach.domain.model.CapturedPhoto
 import com.posecoach.domain.model.HintRule
 import com.posecoach.domain.model.LandmarkPoint
+import com.posecoach.domain.model.Pose
 import com.posecoach.domain.model.PoseSession
 import com.posecoach.domain.model.PoseTemplate
 import org.json.JSONArray
 import org.json.JSONObject
 
-internal fun PoseTemplateEntity.toDomain(): PoseTemplate {
-    return PoseTemplate(
+internal fun CachedPoseEntity.toDomain(): Pose = Pose(
+    id = id, name = name, imageUrl = imageUrl,
+    localImagePath = localImagePath,
+    sourcePhotographer = sourcePhotographer, isAutoIngested = isAutoIngested,
+    peopleType = peopleType.splitPipe(), outfit = outfit.splitPipe(),
+    location = location.splitPipe(), style = style.splitPipe(), cameraAngle = cameraAngle.splitPipe(),
+    complexity = complexity, mood = mood, genderFocus = genderFocus, occasion = occasion,
+    steps = steps.splitPipe(), microTips = microTips.splitPipe(), commonMistakes = commonMistakes.splitPipe(),
+    cameraDistance = cameraDistance, cameraHeight = cameraHeight,
+    cameraTilt = cameraTilt, framing = framing,
+    lightingType = lightingType, lightingTip = lightingTip,
+    viewsCount = viewsCount, savesCount = savesCount,
+    usageCount = usageCount, trendingScore = trendingScore
+)
+
+private fun String.splitPipe() = if (isBlank()) emptyList() else split("|").filter { it.isNotBlank() }
+
+internal fun PoseTemplateEntity.toDomain(): PoseTemplate {    return PoseTemplate(
         id = id,
         name = name,
         category = category,

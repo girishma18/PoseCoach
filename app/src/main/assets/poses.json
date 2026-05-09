@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "name": "Soft Side Lean",
+    "imageUrl": "https://images.unsplash.com/photo-1504593811423-6dd665756598?w=600&q=80",
+    "instructions": "Stand at a 45° angle to the camera. Lean gently to one side, keeping your spine long and relaxed. Let one arm fall naturally and look softly at the lens.",
+    "tags": ["casual", "indoor", "easy"]
+  },
+  {
+    "id": "2",
+    "name": "Hands In Pocket",
+    "imageUrl": "https://images.unsplash.com/photo-1488161628813-04466f872be2?w=600&q=80",
+    "instructions": "Stand straight facing the camera with both hands tucked in pockets. Shift weight to one leg. Keep chin level and shoulders relaxed for a confident look.",
+    "tags": ["casual", "indoor", "easy"]
+  },
+  {
+    "id": "3",
+    "name": "Wall Lean",
+    "imageUrl": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80",
+    "instructions": "Rest your back against a wall with one foot flat against it. Cross arms loosely or let them hang. Tilt your head slightly and look into the camera naturally.",
+    "tags": ["casual", "indoor", "easy"]
+  },
+  {
+    "id": "4",
+    "name": "Stepping Forward",
+    "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80",
+    "instructions": "Take a slow, deliberate step toward the camera. Look straight ahead with confidence. Keep arms swinging naturally at your sides for a candid, dynamic feel.",
+    "tags": ["casual", "outdoor", "medium"]
+  },
+  {
+    "id": "5",
+    "name": "Look Back",
+    "imageUrl": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80",
+    "instructions": "Walk away from the camera, then pause and glance back over one shoulder. Let your hair or outfit flow. Keep the expression relaxed and natural.",
+    "tags": ["casual", "outdoor", "medium"]
+  },
+  {
+    "id": "6",
+    "name": "Arms Raised",
+    "imageUrl": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=600&q=80",
+    "instructions": "Stand outdoors and raise both arms outward or above your head. Look up toward the sky or directly into the camera. Convey freedom and energy.",
+    "tags": ["casual", "outdoor", "easy"]
+  },
+  {
+    "id": "7",
+    "name": "Power Stance",
+    "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80",
+    "instructions": "Stand with feet shoulder-width apart. Square your shoulders to the camera. Rest hands in pockets or on a table edge. Project authority and calm confidence.",
+    "tags": ["formal", "indoor", "easy"]
+  },
+  {
+    "id": "8",
+    "name": "Desk Lean",
+    "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80",
+    "instructions": "Lean slightly against a desk or ledge with arms crossed or resting on the surface. Angle your body at 30° to the camera. Smile with eyes for a polished look.",
+    "tags": ["formal", "indoor", "medium"]
+  },
+  {
+    "id": "9",
+    "name": "Outdoor Formal",
+    "imageUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&q=80",
+    "instructions": "Stand outdoors in a well-lit area. Button your jacket and stand tall. Place one hand in a pocket; let the other hand rest at your side. Look slightly off-camera.",
+    "tags": ["formal", "outdoor", "medium"]
+  },
+  {
+    "id": "10",
+    "name": "Saree Drape Flow",
+    "imageUrl": "https://images.unsplash.com/photo-1610189019599-1c68d490d3b3?w=600&q=80",
+    "instructions": "Hold the pallu of your saree gently in one hand and let it drape naturally. Stand at a 45° angle. Lift your chin slightly and let the fabric cascade for a graceful silhouette.",
+    "tags": ["saree", "indoor", "medium"]
+  },
+  {
+    "id": "11",
+    "name": "Saree Twirl",
+    "imageUrl": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80",
+    "instructions": "Spin slowly so the saree fans outward, then pause mid-twirl for the shot. Raise one arm slightly for balance. Look over your shoulder or straight at the camera.",
+    "tags": ["saree", "outdoor", "medium"]
+  },
+  {
+    "id": "12",
+    "name": "Saree Garden Stroll",
+    "imageUrl": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467?w=600&q=80",
+    "instructions": "Walk slowly through a garden or archway while holding the pallu softly. Keep your gaze forward or glance to the side. Let natural light catch the fabric colours.",
+    "tags": ["saree", "outdoor", "easy"]
+  }
+]

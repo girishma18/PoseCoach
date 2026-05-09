@@ -11,26 +11,22 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.State
-import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
 @Composable
 fun CategoryScreen(
-    categories: kotlinx.coroutines.flow.StateFlow<List<String>>,
+    categories: List<String>,
     onCategoryClick: (String) -> Unit
 ) {
-    val items: State<List<String>> = categories.collectAsState()
-
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        items(items.value) { category ->
+        items(categories) { category ->
             Card(
                 modifier = Modifier
                     .fillMaxWidth()

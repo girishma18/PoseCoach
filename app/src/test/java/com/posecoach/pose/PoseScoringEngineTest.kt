@@ -23,8 +23,14 @@ class PoseScoringEngineTest {
     @Test
     fun very_different_landmarks_produce_lower_score() {
         val engine = PoseScoringEngine()
-        val live = List(30) { LandmarkPoint(x = 0.8f, y = 0.8f) }
-        val target = List(30) { LandmarkPoint(x = 0.1f, y = 0.1f) }
+        // Live landmarks: joints spread in a clearly different spatial arrangement to target.
+        // Must have variation within each set so normalization does not collapse them to zero.
+        val live = List(30) { i ->
+            LandmarkPoint(x = (i % 5) * 0.05f, y = (i / 5) * 0.05f)
+        }
+        val target = List(30) { i ->
+            LandmarkPoint(x = 0.9f - (i % 5) * 0.05f, y = 0.9f - (i / 5) * 0.05f)
+        }
 
         val result = engine.score(
             liveRaw = live,
@@ -33,6 +39,6 @@ class PoseScoringEngineTest {
             nowMs = 1_000L
         )
 
-        assertTrue(result.score < 70f)
+        assertTrue("Expected score < 70 but was ${result.score}", result.score < 70f)
     }
 }
